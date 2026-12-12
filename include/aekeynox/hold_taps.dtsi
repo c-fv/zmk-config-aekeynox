@@ -92,7 +92,7 @@
   #define NUM_LAYER NUM_ROW_LAYER
   #define HRM_LAYER NUM_ROW_LAYER
   #define S34_LAYER NUM_ROW_LAYER
-  #define REACH_TAP ESCAPE
+  #define REACH_TAP DEL
 #else
   #define NAV_LAYER NAV_NUM_LAYER
   #define NUM_LAYER NAV_NUM_LAYER
