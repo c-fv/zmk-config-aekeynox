@@ -1,9 +1,11 @@
 // By default, use non-alpha keys on outer columns
 #ifndef USE_ALPHA_ON_OUTER_KEYS
-  #define LTOP  TAB
-  #define LHOME ESCAPE
-  #define RTOP  BACKSPACE
-  #define RHOME ENTER
+  #define LTOP    ENTER
+  #define LHOME   ESCAPE
+  #define LBOTTOM LCTL
+  #define RTOP    ENTER
+  #define RHOME   DEL
+  #define RBOTTOM RSHIFT
 
 // QWERTY-intl users might want to customize this section to better match their main language.
 // Here's an example that should work well with Latin/Romance languages.
